@@ -1,5 +1,7 @@
 # Skywave Light
 
+日本語 · [English](README.en.md)
+
 白い背景に濃紺の文字と水色のアクセントを合わせた [Omarchy](https://omarchy.org/) 用のライトテーマです。静止画と動画を合わせて10種類の壁紙を収録しています。
 
 [Skywave Dark](https://github.com/k-noguchi0502/omarchy-skywave-dark-theme) · [Skywave Icons](https://github.com/k-noguchi0502/omarchy-skywave-icons)
