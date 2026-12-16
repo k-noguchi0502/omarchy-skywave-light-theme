@@ -39,4 +39,4 @@ omarchy theme install https://github.com/k-noguchi0502/omarchy-skywave-light-the
 
 ## クレジット
 
-Omarchy Wave は Firecrawl Light の壁紙と [Omarchy のワードマーク](https://omarchy.jp/brand/omarchy-wordmark.svg) をもとにしています。Tidal は White の動画を水色に調整し、Blue Silk は Lupine の `04-elegant-blue-wave.webp` を使用しています。[Omarchy 由来の素材に関するライセンス](LICENSE-Omarchy)
+Omarchy Wave のロゴには [Omarchy のワードマーク](https://omarchy.jp/brand/omarchy-wordmark.svg) を使用しています。Tidal は White の動画を水色に調整し、Blue Silk は Lupine の `04-elegant-blue-wave.webp` を使用しています。[Omarchy 由来の素材に関するライセンス](LICENSE-Omarchy)
